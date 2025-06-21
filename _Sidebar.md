@@ -8,7 +8,11 @@
 ## BackEnd
 [BackEnd]
 
-## 주요 서비스
-[Kurento Media Server](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/Kurento-Media-Server). 
+## Kurento Media Server
+[Kurento Media Server](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/Kurento-Media-Server)
+
+## OpenVidu
 [OpenVidu](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/OpenVidu)     
+
+## Redis
 [Redis](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/Redis). 
