@@ -3,7 +3,7 @@
 
 # 서비스 배포 정리
 ## FrontEnd
-[front](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/ChatForYou.io-ForntEnd)
+[FrontEnd](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/ChatForYou.io-ForntEnd)
 
 ## BackEnd
 [BackEnd](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/ChatForyou.io-BackEnd)
