@@ -1,5 +1,5 @@
-# ChatForYou Wiki Home
-[Home!](https://github.com/SeJonJ/ChatForYou/wiki/ChatForYou-Wiki-Home)
+# ChatForYou.io Wiki Home
+[Home!](https://github.com/chatforyou-io/ChatForYou.io-back/wiki)
 
 # 서비스 배포 정리
 ## FrontEnd
@@ -9,6 +9,6 @@
 [BackEnd]
 
 ## 주요 서비스
-[Kurento Media Server]  
-[OpenVidu]  
-[Redis]  
+[Kurento Media Server](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/Kurento-Media-Server)
+[OpenVidu](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/OpenVidu)  
+[Redis](https://github.com/chatforyou-io/ChatForYou.io-back/wiki/Redis)
