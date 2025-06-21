@@ -1,9 +1,7 @@
 # ChatForyou.io FrontEnd
 - chatforyou.io front 에 관한 배포 yaml 입니다.
 - 자세한 개발 정보는 아래 내용을 참고해주시기 바랍니다.
-
-repo : https://github.com/chatforyou-io/front-chatforyou-io
-
+GitHub Repo : https://github.com/chatforyou-io/front-chatforyou-io
 
 ```yaml
 apiVersion: apps/v1
